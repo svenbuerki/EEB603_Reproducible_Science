@@ -156,6 +156,12 @@ signup_date <- format(min(datesclass$Date[datesclass$WeekID == 3]), "%Y-%m-%d")
 # carry no student deadlines, so they are dropped from Table 2 and cannot be
 # signed up for. To hand a chapter back to the students, remove it here.
 ###~~~
+###~~~
+# Google Drive folder where the final individual project is uploaded. Defined
+# here so the link appears once and can be changed in one place.
+###~~~
+DRIVE_REPORT <- "https://drive.google.com/drive/folders/1pbh9MBB-NMFtX3qQZvdFeCRooATBfucL?usp=drive_link"
+
 INSTRUCTOR_LED <- c("7", "8")
 instructor_led_txt <- paste("Chapter", paste(INSTRUCTOR_LED, collapse = " and "))
 ```
@@ -170,7 +176,7 @@ This year I am teaching **`r instructor_led_txt`** myself, given the size of the
 
 **The project proposal may be revised and resubmitted for up to the full 50 points.** This is optional and open to everyone, and the deadline is in Table \@ref(tab:deadlines) below. See [Revise and Resubmit](https://svenbuerki.github.io/EEB603_Reproducible_Science/Assignments.html#proposalrevise) on the Assignments page for what to hand in.
 
-Please also read the [Late Work Policy](https://svenbuerki.github.io/EEB603_Reproducible_Science/index.html#LateWork) in the syllabus. In particular, **your bioinformatics tutorial must be submitted one week before you teach it. This is a firm deadline, and extensions are not available.** The individual report may be submitted up to **one week late**, but late submissions are subject to the consequences described in the [Late Work Policy](https://svenbuerki.github.io/EEB603_Reproducible_Science/index.html#LateWork). **I strongly recommend submitting your report by the deadline whenever possible.**
+Please also read the [Late Work Policy](https://svenbuerki.github.io/EEB603_Reproducible_Science/index.html#LateWork) in the syllabus. In particular, **your bioinformatics tutorial must be submitted one week before you teach it. This is a firm deadline, and extensions are not available.** The individual report may be submitted up to **one week late**, but late submissions are subject to the consequences described in the [Late Work Policy](https://svenbuerki.github.io/EEB603_Reproducible_Science/index.html#LateWork). **I strongly recommend submitting your report by the deadline whenever possible.** Upload the report to [this Google Drive folder](`r DRIVE_REPORT`).
 
 ```{r deadlines, echo=FALSE}
 ###~~~
@@ -187,7 +193,7 @@ deadlines <- data.frame(
     "Bioinformatics tutorial (written)",
     "Teaching your bioinformatics tutorial",
     "Participation and engagement (PARTS 1 & 2)",
-    "Individual project -- final report",
+    sprintf("Individual project -- final report ([upload here](%s))", DRIVE_REPORT),
     "Oral presentation -- slides",
     "Oral presentation",
     "TOTAL"),
