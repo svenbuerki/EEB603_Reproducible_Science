@@ -209,7 +209,9 @@ deadlines <- data.frame(
     "throughout PARTS 1 and 2",
     dl_date("Turn in individual projects"),
     dl_date("Upload slides"),
-    paste(format(tail(datesclass$Date, 2), "%Y-%m-%d"), collapse = " & "),
+    # Derived from the schedule, not the last two sessions: all eight talks are
+    # in one session now, so the second finals-week slot carries no class.
+    format(datesclass$Date[grep("Oral presentations", topic$Topic)[1]], "%Y-%m-%d"),
     ""),
   Time = c("before class", "5 PM MT", "5 PM MT", "5 PM MT", "in class", "--", "5 PM MT", "5 PM MT", "in class", ""),
   `Evaluation form` = c(

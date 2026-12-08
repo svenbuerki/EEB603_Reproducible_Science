@@ -277,7 +277,10 @@ The third and final stage. An 8-minute presentation of your project during the f
 
 The rubric covers topic introduction, scientific content, reproducible science practices, slide design, oral delivery, and accessibility to a broad audience. A fifth of the marks go to **Reproducible Science Practices** --- the tools and workflow you used, and how transparent and replicable they are --- so this is not only a test of how well you speak.
 
+**All eight presentations are in one session: Tuesday 15 December, 9:00 to 10:15 AM, Raptor Research Center Rm 119.** The running order below gives your slot, and asks you to arrive by 8:55 AM so that every deck is loaded before the first talk. Please stay for the whole session: it is also where you see how your peers solved problems in their own fields.
+
 <a href="Evaluation_Forms/Oral_Presentation_Evaluation_Form.pdf" class="btn btn-primary" target="_blank" rel="noopener">Presentation rubric (pdf)</a>
+<a href="Oral_presentations/Oral_presentations_order.pdf" class="btn btn-primary" target="_blank" rel="noopener">Running order (pdf)</a>
 
 # How the Assessments Map onto the Learning Outcomes
 
