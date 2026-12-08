@@ -279,6 +279,8 @@ The rubric covers topic introduction, scientific content, reproducible science p
 
 **All eight presentations are in one session: Tuesday 15 December, 9:00 to 10:15 AM, Raptor Research Center Rm 119.** The running order below gives your slot, and asks you to arrive by 8:55 AM so that every deck is loaded before the first talk. Please stay for the whole session: it is also where you see how your peers solved problems in their own fields.
 
+**Where the slides go.** Upload your slide deck to the [slides folder](https://drive.google.com/drive/folders/1m282C0MIO-3pqpsdpX5uokeIPLVVl9Ai?usp=drive_link) on our course Google Drive by **Thursday 10 December at 5 PM MT**.
+
 <a href="Evaluation_Forms/Oral_Presentation_Evaluation_Form.pdf" class="btn btn-primary" target="_blank" rel="noopener">Presentation rubric (pdf)</a>
 <a href="Oral_presentations/Oral_presentations_order.pdf" class="btn btn-primary" target="_blank" rel="noopener">Running order (pdf)</a>
 

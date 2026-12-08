@@ -162,6 +162,9 @@ signup_date <- format(min(datesclass$Date[datesclass$WeekID == 3]), "%Y-%m-%d")
 ###~~~
 DRIVE_REPORT <- "https://drive.google.com/drive/folders/1pbh9MBB-NMFtX3qQZvdFeCRooATBfucL?usp=drive_link"
 
+# Google Drive folder for the oral presentation slide decks.
+DRIVE_SLIDES <- "https://drive.google.com/drive/folders/1m282C0MIO-3pqpsdpX5uokeIPLVVl9Ai?usp=drive_link"
+
 INSTRUCTOR_LED <- c("7", "8")
 instructor_led_txt <- paste("Chapter", paste(INSTRUCTOR_LED, collapse = " and "))
 ```
@@ -196,7 +199,7 @@ deadlines <- data.frame(
     "Teaching your bioinformatics tutorial",
     "Participation and engagement (PARTS 1 & 2)",
     sprintf("Individual project -- final report ([upload here](%s))", DRIVE_REPORT),
-    "Oral presentation -- slides",
+    sprintf("Oral presentation -- slides ([upload here](%s))", DRIVE_SLIDES),
     "Oral presentation",
     "TOTAL"),
   Points = c("--", "50", "--", "150", "100", "50", "150", "--", "100", "**600**"),
