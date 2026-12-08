@@ -263,7 +263,7 @@ The full reproducible workflow, tailored to your thesis project or a selected pu
 
 The rubric covers framing of the scientific problem, use of data sources, the data management workflow, reproducible code and computational workflow, reproducibility and transparency, citations, and writing quality.
 
-**Deadline:** **Thursday, 3 December at 5 PM MT**. Accepted up to one week late, and no later --- see the [Late Work Policy](index.html#LateWork).
+**Deadline:** **Tuesday, 8 December at 5 PM MT**, extended from 3 December. That extension takes the place of the one-week window in the [Late Work Policy](index.html#LateWork), so **it is the final deadline and no further extension will be granted.**
 
 **Where it goes.** Upload your report to the [final report folder](https://drive.google.com/drive/folders/1pbh9MBB-NMFtX3qQZvdFeCRooATBfucL?usp=drive_link) on our course Google Drive. Hand in a folder named with your first and last name, containing everything needed to knit the report on another machine, exactly as for the [proposal](#proposalsubmit).
 

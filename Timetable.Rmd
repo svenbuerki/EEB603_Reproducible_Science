@@ -178,6 +178,8 @@ This year I am teaching **`r instructor_led_txt`** myself, given the size of the
 
 Please also read the [Late Work Policy](https://svenbuerki.github.io/EEB603_Reproducible_Science/index.html#LateWork) in the syllabus. In particular, **your bioinformatics tutorial must be submitted one week before you teach it. This is a firm deadline, and extensions are not available.** The individual report may be submitted up to **one week late**, but late submissions are subject to the consequences described in the [Late Work Policy](https://svenbuerki.github.io/EEB603_Reproducible_Science/index.html#LateWork). **I strongly recommend submitting your report by the deadline whenever possible.** Upload the report to [this Google Drive folder](`r DRIVE_REPORT`).
 
+**The final report deadline was extended to Tuesday 8 December at 5 PM MT.** That extension takes the place of the one-week late window for this assignment, so **it is the final deadline and no further extension will be granted.**
+
 ```{r deadlines, echo=FALSE}
 ###~~~
 # Table 1: deadlines and points for all assessments
